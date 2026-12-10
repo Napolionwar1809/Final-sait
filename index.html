@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творческая мастерская | Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+        <div class="logo">🎨 ArtSpace</div>
+        <button class="burger" id="burgerMenu">☰</button>
+        <nav>
+            <ul id="navList">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <h1>Добро пожаловать в мир творчества!</h1>
+            <p>Здесь мы создаем искусство, делимся вдохновением и проводим мастер-классы.</p>
+        </section>
+
+        <h2 style="text-align: center; margin-bottom: 20px;">Галерея наших работ</h2>
+        
+
+        <div class="carousel-container">
+            <div class="carousel-track" id="track">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1000&auto=format&fit=crop" alt="Творчество 1">
+                <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=1000&auto=format&fit=crop" alt="Творчество 2">
+                <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?q=80&w=1000&auto=format&fit=crop" alt="Творчество 3">
+            </div>
+            <button class="carousel-btn prev-btn" id="prevBtn">&#10094;</button>
+            <button class="carousel-btn next-btn" id="nextBtn">&#10095;</button>
+        </div>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 ArtSpace. Творческая мастерская. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

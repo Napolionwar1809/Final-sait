@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творческая мастерская | Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🎨 ArtSpace</div>
+        <button class="burger" id="burgerMenu">☰</button>
+        <nav>
+            <ul id="navList">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html" class="active">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center;">Свяжитесь с нами</h1>
+        
+        <div class="grid-container">
+            <div class="card">
+                <h3>Наши контакты</h3>
+                <p>📍 г. Москва, ул. Творческая, д. 15</p>
+                <p>📞 +7 (999) 123-45-67</p>
+                <p>✉️ info@artspace.ru</p>
+                <p>🕒 Мы работаем ежедневно с 10:00 до 20:00</p>
+            </div>
+
+            <div class="contact-form">
+                <h3>Оставить заявку</h3>
+                <form onsubmit="event.preventDefault(); alert('Сообщение отправлено! Мы свяжемся с вами.');">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш Email" required>
+                    <textarea rows="4" placeholder="Ваше сообщение" required></textarea>
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ArtSpace. Творческая мастерская. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
